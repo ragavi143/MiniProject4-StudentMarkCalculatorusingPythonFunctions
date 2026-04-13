@@ -1,0 +1,21 @@
+MiniProject4:StudentMarkCalculatorusingPythonFunctions
+1.Project Title
+StudentMarkCalculatorusingPythonFunctions
+2.ProblemStatement
+To develop a simple program using Python functions that calculates the totalmarks and average marks of a student.
+3.Objective
+•	TounderstandtheconceptoffunctionsinPython
+•	Tocalculatetotalandaveragemarks
+•	TopracticebasicPythonprogrammingconcepts
+4.ToolsUsed • Python3
+•	IDLE/ VSCode
+5.Description
+The Student Mark Calculator is a simple Python program that uses functions to calculate the total and average marks of a student. The program asks the user to entermarksfordifferentsubjects.Thenitcalculatesthetotalmarksandaverage	using Python functions and displays the result
+6.Algorithm
+•	Startthe program
+•	Createafunctiontocalculatetotalmarks
+•	Createafunctiontocalculateaveragemarks
+•	Asktheusertoentermarksfor subjects
+•	Calculatetotalmarks
+•	Calculateaveragemarks
+•	Displaytheresult • Stoptheprogram
