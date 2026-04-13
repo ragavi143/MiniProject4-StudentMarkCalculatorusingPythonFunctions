@@ -1,0 +1,7 @@
+# Function to calculate total deftotal_marks(m1,m2,m3):
+return m1+m2 +m3
+#Functiontocalculateaverage def average_marks(total):
+returntotal/3
+#Inputmarks m1=int(input("Entermark1:")) m2=int(input("Entermark2:")) m3=int(input("Entermark3:"))
+#Functioncall total=total_marks(m1,m2,m3) avg = average_marks(total)
+# Display result print("TotalMarks:",total) print("AverageMarks:",avg)
